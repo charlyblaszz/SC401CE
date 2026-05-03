@@ -1,0 +1,320 @@
+{
+  "caseStudy": "Caso de estudio\n\nInstrucciones\n\nEste es un caso de estudio. Los casos de estudio no tienen un tiempo asignado de forma independiente de otras secciones del examen. Puedes usar tanto tiempo de examen como desees para completar cada caso de estudio. Sin embargo, puede haber casos de estudio adicionales u otras secciones del examen. Administra tu tiempo para asegurarte de poder completar todas las secciones del examen dentro del tiempo proporcionado. Presta atención al Progreso del Examen en la parte superior de la pantalla para que tengas tiempo suficiente para completar cualquier sección del examen que siga a este caso de estudio.\n\nPara responder las preguntas del caso de estudio, deberás consultar la información que se proporciona en el caso. Los casos de estudio y las preguntas asociadas pueden contener exhibiciones u otros recursos que proporcionan más información sobre el escenario descrito en el caso. La información proporcionada en una pregunta individual no se aplica a las otras preguntas del caso de estudio.\n\nAl final de este caso de estudio aparecerá una Pantalla de Revisión. Desde la Pantalla de Revisión, puedes revisar y cambiar tus respuestas antes de pasar a la siguiente sección del examen. Después de salir de este caso de estudio, NO podrás volver a él.\n\nPara iniciar el caso de estudio\n\nPara mostrar la primera pregunta de este caso de estudio, selecciona el botón \"Next\". A la izquierda de la pregunta, un menú proporciona vínculos a información como requisitos del negocio, el entorno existente y las declaraciones de problemas. Lee toda esta información antes de responder cualquier pregunta. Cuando estés listo para responder una pregunta, selecciona el botón \"Question\" para volver a la pregunta.\n\nDescripción general\n\nContoso, Ltd. es una empresa de consultoría que tiene una oficina principal en Montreal y tres sucursales en Seattle, Boston y Johannesburgo.\n\nEntorno existente\n\nEntorno de Microsoft 365\n\nContoso tiene un inquilino de Microsoft 365 E5. El inquilino contiene las cuentas de usuario administrativas que se muestran en la siguiente tabla.\n\nNombre | Rol\nAdmin1 | Lector global\nAdmin2 | Administrador de datos de cumplimiento\nAdmin3 | Administrador de cumplimiento\nAdmin4 | Operador de seguridad\nAdmin5 | Administrador de seguridad\n\nLos usuarios almacenan datos en las siguientes ubicaciones:\n\n• Sitios de SharePoint\n• Cuentas de OneDrive\n• Correo electrónico de Exchange\n• Carpetas públicas de Exchange\n• Chats de Teams\n• Mensajes de canal de Teams\n\nCuando los usuarios del departamento de investigación crean documentos, deben agregar un código de proyecto de 10 dígitos a cada documento. Los códigos de proyecto que comienzan con los dígitos 999 son confidenciales.\n\nContoso no está utilizando el reconocimiento óptico de caracteres (OCR) en Microsoft 365.\n\nEntorno de SharePoint Online\n\nContoso tiene cuatro sitios de Microsoft SharePoint Online llamados Site1, Site2, Site3 y Site4.\n\nSite2 contiene los archivos que se muestran en la siguiente tabla.\n\nNombre | Número de códigos SWIFT en el archivo\nFile1.docx | 1\nFile2.bmp | 4\nFile3.txt | 3\nFile4.xlsx | 7\n\nDos usuarios llamados User1 y User2 tienen roles asignados para Site2 como se muestra en la siguiente tabla.\n\nUsuario | Rol\nUser1 | Propietario del sitio\nUser2 | Visitante del sitio\n\nSite3 almacena documentos relacionados con los proyectos de la empresa. Los documentos están organizados en una jerarquía de carpetas basada en el proyecto.\n\nSite4 tiene aplicadas las siguientes dos directivas de retención:\n\n• Nombre: Site4RetentionPolicy1\n  • Ubicaciones para aplicar la directiva: Site4\n  • Eliminar elementos con antigüedad mayor a: 2 años\n  • Eliminar contenido basado en: Cuando se crearon los elementos\n\n• Nombre: Site4RetentionPolicy2\n  • Ubicaciones para aplicar la directiva: Site4\n  • Conservar los elementos por un período específico: 4 años\n  • Iniciar el período de retención basado en: Cuando se crearon los elementos\n  • Al final del período de retención: No hacer nada\n\nDeclaraciones del problema\n\nLa administración de Contoso está preocupada por fugas de datos. En varias ocasiones, se filtraron documentos confidenciales del departamento de investigación.\n\nRequisitos\n\nCambios planeados\n\nContoso planea crear la siguiente directiva de prevención de pérdida de datos (DLP):\n\n• Nombre: DLP Policy1\n• Ubicaciones para aplicar la directiva: Site2\n• Condiciones:\n  • El contenido contiene cualquiera de estos tipos de información confidencial: Código SWIFT\n  • Recuento de instancias: de 2 a cualquiera\n• Acciones: Restringir el acceso al contenido\n\nRequisitos técnicos\n\nContoso debe cumplir con los siguientes requisitos técnicos:\n\n• Todos los usuarios administrativos deben poder revisar informes de DLP.\n• Siempre que sea posible, se debe usar el principio de menor privilegio.\n• Para todos los usuarios, todos los datos de Microsoft 365 deben conservarse durante al menos un año.\n• Los documentos confidenciales deben detectarse y protegerse mediante Microsoft 365.\n• Los documentos de Site1 que incluyan números de tarjetas de crédito deben etiquetarse automáticamente.\n• Todos los usuarios administrativos deben poder crear etiquetas de confidencialidad de Microsoft 365.\n• Después de que un proyecto se complete, los documentos en Site3 relacionados con el proyecto deben conservarse durante 10 años.",
+  "questions": [{
+  "question": "Necesitas cumplir con el requisito de retención de los datos de Microsoft 365 de los usuarios.\n\n¿Cuál es el número mínimo de directivas de retención necesarias para lograr el objetivo?",
+  "options": {
+    "A": "1",
+    "B": "2",
+    "C": "3",
+    "D": "4",
+    "E": "6"
+  },
+  "correct": "B",
+  "explanation": {
+    "yes": ""
+  }
+},{
+  "question": "Necesitas cumplir con los requisitos técnicos para los documentos confidenciales.\n\n¿Qué deberías crear primero y qué deberías usar como método de detección? Para responder, selecciona las opciones adecuadas en el área de respuesta.",
+  "type": "dropdown",
+  "items": [
+    {
+      "label": "Crear primero:",
+      "options": [
+        "Una evaluación de Compliance Manager",
+        "Una búsqueda de contenido",
+        "Una directiva de DLP",
+        "Un tipo de información confidencial",
+        "Una etiqueta de confidencialidad"
+      ],
+      "correct": "Un tipo de información confidencial"
+    },
+    {
+      "label": "Usar como método de detección:",
+      "options": [
+        "Diccionario",
+        "Tipo de archivo",
+        "Palabras clave",
+        "Expresión regular"
+      ],
+      "correct": "Expresión regular"
+    }
+  ],
+  "explanation": {
+    "yes": "Para detectar y proteger documentos confidenciales, se necesita primero un tipo de información confidencial personalizado que permita identificar los códigos de proyecto que comienzan con 999, y la expresión regular es el método adecuado para detectar ese patrón específico.",
+    "no": "Las otras opciones no permiten identificar de forma precisa patrones personalizados como los códigos de proyecto confidenciales que comienzan con 999."
+  }
+},{
+  "question": "Necesitas cumplir con los requisitos técnicos para los documentos de Site1.\n\n¿Qué tres acciones deberías realizar en secuencia?",
+  "type": "dropdown",
+  "items": [
+    {
+      "label": "Acción 1:",
+      "options": [
+        "Crear un tipo de información confidencial",
+        "Crear una etiqueta de confidencialidad",
+        "Crear una directiva de etiquetado automático"
+      ],
+      "correct": "Crear un tipo de información confidencial"
+    },
+    {
+      "label": "Acción 2:",
+      "options": [
+        "Crear un tipo de información confidencial",
+        "Crear una etiqueta de confidencialidad",
+        "Crear una directiva de etiquetado automático"
+      ],
+      "correct": "Crear una etiqueta de confidencialidad"
+    },
+    {
+      "label": "Acción 3:",
+      "options": [
+        "Crear un tipo de información confidencial",
+        "Crear una etiqueta de confidencialidad",
+        "Crear una directiva de etiquetado automático"
+      ],
+      "correct": "Crear una directiva de etiquetado automático"
+    }
+  ],
+  "explanation": {
+    "yes": "Para cumplir con los requisitos de Site1, primero se debe definir cómo detectar la información sensible mediante un tipo de información confidencial, después crear la etiqueta que clasificará el contenido y finalmente configurar una directiva de etiquetado automático que aplique la etiqueta cuando se detecte la información.",
+    "no": ""
+  }
+},{
+  "question": "Estás revisando las directivas del entorno de SharePoint Online.\n\nPara cada una de las siguientes afirmaciones, selecciona Sí si la afirmación es verdadera. De lo contrario, selecciona No.",
+  "type": "dropdown",
+  "items": [
+    {
+      "label": "Si un usuario crea un archivo en Site4 el 1 de enero de 2025, los usuarios podrán acceder al archivo el 15 de enero de 2027.",
+      "options": [
+        "Sí",
+        "No"
+      ],
+      "correct": "Sí"
+    },
+    {
+      "label": "Si un usuario elimina un archivo de Site4 que se creó el 1 de enero de 2025, un usuario administrativo podrá recuperar el archivo el 15 de abril de 2027.",
+      "options": [
+        "Sí",
+        "No"
+      ],
+      "correct": "Sí"
+    },
+    {
+      "label": "Si un usuario elimina un archivo de Site4 que se creó el 1 de enero de 2025, un usuario administrativo podrá recuperar el archivo el 15 de abril de 2030.",
+      "options": [
+        "Sí",
+        "No"
+      ],
+      "correct": "No"
+    }
+  ],
+  "explanation": {
+    "yes": "Las directivas de retención de Site4 permiten el acceso durante el período de retención y la recuperación administrativa mientras el contenido esté retenido. Después de que finaliza el período total de retención aplicable, el contenido ya no puede recuperarse.",
+    "no": ""
+  }
+},{
+  "question": "Necesitas cumplir con los requisitos técnicos para la creación de las etiquetas de confidencialidad.\n\n¿A qué usuario o usuarios debes asignar el rol de Administrador de etiquetas de confidencialidad?",
+  "options": {
+    "A": "Solo Admin1",
+    "B": "Solo Admin1 y Admin4",
+    "C": "Solo Admin1 y Admin5",
+    "D": "Solo Admin1, Admin2 y Admin3",
+    "E": "Solo Admin1, Admin2, Admin4 y Admin5"
+  },
+  "correct": "D",
+  "explanation": {
+    "yes": "El rol de Administrador de etiquetas de confidencialidad debe asignarse a los usuarios que necesitan crear y administrar etiquetas de confidencialidad. Según los roles existentes, Admin1 (Lector global), Admin2 (Administrador de datos de cumplimiento) y Admin3 (Administrador de cumplimiento) cumplen con el principio de menor privilegio y con los requisitos técnicos.",
+    "no": {
+      "A": "Admin1 por sí solo no cubre todos los roles de cumplimiento requeridos.",
+      "B": "Admin4 es Operador de seguridad y no requiere administrar etiquetas de confidencialidad.",
+      "C": "Admin5 es Administrador de seguridad, un rol más amplio de lo necesario.",
+      "E": "Incluir Admin4 y Admin5 otorga privilegios adicionales innecesarios."
+    }
+  }
+},{
+  "question": "Necesitas cumplir con los requisitos técnicos después de activar DLPpolicy1.\n\n¿Cuántos archivos en Site2 pueden acceder User1 y User2? Para responder, selecciona las opciones adecuadas en el área de respuesta.",
+  "type": "dropdown",
+  "items": [
+    {
+      "label": "Número de archivos a los que User1 puede acceder:",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correct": "2"
+    },
+    {
+      "label": "Número de archivos a los que User2 puede acceder:",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correct": "1"
+    }
+  ],
+  "explanation": {
+    "yes": "Después de activar DLPpolicy1 y restringir el acceso al contenido que contiene entre 2 o más códigos SWIFT, User1 (propietario del sitio) aún puede acceder a dos archivos que no cumplen las condiciones de la directiva, mientras que User2 (visitante del sitio) solo puede acceder a un archivo permitido.",
+    "no": ""
+  }
+},{
+  "question": "Tienes una suscripción de Microsoft 365.\n\nTienes un usuario llamado User1. Varios usuarios tienen acceso completo al buzón de User1.\n\nAlgunos mensajes de correo electrónico enviados a User1 parecen haber sido leídos y eliminados antes de que el usuario los viera.\n\nCuando buscas en el registro de auditoría del portal de Microsoft Purview para identificar quién inició sesión en el buzón de User1, los resultados están en blanco.\n\nNecesitas asegurarte de poder ver futuros inicios de sesión en el buzón de User1.\n\nSolución: Ejecutas el comando Set-AuditConfig -Workload Exchange.\n\n¿Esto cumple con el objetivo?",
+  "options": {
+    "A": "Sí",
+    "B": "No"
+  },
+  "correct": "B",
+  "explanation": {
+    "yes": "",
+    "no": "El comando Set-AuditConfig -Workload Exchange no habilita el registro de auditoría de inicio de sesión en buzones. Para registrar futuras actividades, como accesos al buzón, es necesario asegurarse de que la auditoría unificada esté habilitada correctamente en Microsoft Purview."
+  }
+},{
+  "question": "Tienes una suscripción de Microsoft 365.\n\nTienes un usuario llamado User1. Varios usuarios tienen acceso completo al buzón de User1.\n\nAlgunos mensajes de correo electrónico enviados a User1 parecen haber sido leídos y eliminados antes de que el usuario los viera.\n\nCuando buscas en el registro de auditoría del portal de Microsoft Purview para identificar quién inició sesión en el buzón de User1, los resultados están en blanco.\n\nNecesitas asegurarte de poder ver futuros inicios de sesión en el buzón de User1.\n\nSolución: Ejecutas el comando Set-AdminAuditLogConfig -AdminAuditLogEnabled $true -AdminAuditLogCmdlets *Mailbox*.\n\n¿Esto cumple con el objetivo?",
+  "options": {
+    "A": "Sí",
+    "B": "No"
+  },
+  "correct": "B",
+  "explanation": {
+    "yes": "",
+    "no": "El comando Set-AdminAuditLogConfig solo habilita el registro de auditoría de comandos administrativos y no registra actividades de acceso al buzón realizadas por usuarios o usuarios delegados. Para registrar accesos, lecturas y eliminaciones de mensajes en el buzón de User1, se debe habilitar la auditoría del buzón mediante el comando Set-Mailbox -Identity \"User1\" -AuditEnabled $true."
+  }
+},{
+  "question": "Recientemente descubriste que los desarrolladores de tu empresa enviaron por correo electrónico claves de cuentas de Azure Storage en texto sin cifrar a terceros.\n\nNecesitas asegurarte de que, cuando se envíen por correo electrónico claves de cuentas de Azure Storage, los correos estén cifrados.\n\nSolución: Creas una directiva de prevención de pérdida de datos (DLP) que tenga seleccionados el correo electrónico de Exchange, los sitios de SharePoint, las cuentas de OneDrive y los mensajes de chat y canal de Teams.\n\n¿Esto cumple con el objetivo?",
+  "options": {
+    "A": "Sí",
+    "B": "No"
+  },
+  "correct": "A",
+  "explanation": {
+    "yes": "Una directiva de DLP que incluya Exchange permite detectar información confidencial como claves de cuentas de Azure Storage en correos electrónicos y aplicar acciones de protección, como el cifrado del mensaje, cumpliendo con el objetivo de evitar que se envíen en texto sin cifrar.",
+    "no": ""
+  }
+},{
+  "question": "Después de responder una pregunta en esta sección, NO podrás volver a ella. Como resultado, estas preguntas no aparecerán en la pantalla de revisión.\n\nRecientemente descubriste que los desarrolladores de tu empresa enviaron por correo electrónico claves de cuentas de Azure Storage en texto sin cifrar a terceros.\n\nNecesitas asegurarte de que, cuando se envíen por correo electrónico claves de cuentas de Azure Storage, los correos estén cifrados.\n\nSolución: Configuras una regla de flujo de correo que coincida con los patrones de texto.\n\n¿Esto cumple con el objetivo?",
+  "options": {
+    "A": "Sí",
+    "B": "No"
+  },
+  "correct": "B",
+  "explanation": {
+    "yes": "",
+    "no": "Las reglas de flujo de correo basadas únicamente en patrones de texto no ofrecen una detección ni protección tan confiable como las directivas de DLP con tipos de información confidencial. Además, no garantizan correctamente el cifrado automático de claves de Azure Storage en todos los escenarios."
+  }
+},{
+  "question": "Tienes un inquilino de Microsoft 365 y 500 equipos que ejecutan Windows 11. Los equipos están incorporados a Microsoft Purview.\n\nDescubres que una aplicación de terceros llamada Tailspin_scanner.exe accedió a información confidencial protegida en varios equipos. Tailspin_scanner.exe está instalada localmente en los equipos.\n\nNecesitas bloquear que Tailspin_scanner.exe acceda a documentos confidenciales sin impedir que la aplicación acceda a otros documentos.\n\nSolución: Desde Microsoft Defender for Cloud Apps, creas una directiva de detección de aplicaciones.\n\n¿Esto cumple con el objetivo?",
+  "options": {
+    "A": "Sí",
+    "B": "No"
+  },
+  "correct": "B",
+  "explanation": {
+    "yes": "",
+    "no": "Una directiva de detección de aplicaciones en Microsoft Defender for Cloud Apps se usa para identificar y evaluar aplicaciones, pero no permite bloquear de forma granular el acceso de una aplicación local a documentos confidenciales específicos. Para este escenario se requieren controles de endpoint y directivas de protección de información, como Endpoint DLP."
+  }
+},{
+  "question": "Implementas la prevención de pérdida de datos para puntos de conexión de Microsoft 365 (Endpoint DLP).\n\nTienes equipos que ejecutan Windows 11 y tienen instaladas las aplicaciones de Microsoft 365. Los equipos están unidos a un inquilino de Microsoft Entra.\n\nNecesitas asegurarte de que las directivas de Endpoint DLP puedan proteger el contenido en los equipos.\n\nSolución: Implementas el cliente de Microsoft Purview Information Protection en los equipos.\n\n¿Esto cumple con el objetivo?",
+  "options": {
+    "A": "Sí",
+    "B": "No"
+  },
+  "correct": "B",
+  "explanation": {
+    "yes": "",
+    "no": "Endpoint DLP en Windows 11 no requiere el cliente de Microsoft Purview Information Protection. Endpoint DLP usa capacidades integradas del sistema operativo y Microsoft Defender para Endpoint. El cliente clásico de Information Protection ya no es necesario para proteger contenido con Endpoint DLP."
+  }
+},{
+  "question": "Implementas la prevención de pérdida de datos para puntos de conexión de Microsoft 365 (Endpoint DLP).\n\nTienes equipos que ejecutan Windows 11 y tienen instaladas las aplicaciones de Microsoft 365. Los equipos están unidos a un inquilino de Microsoft Entra.\n\nNecesitas asegurarte de que las directivas de Endpoint DLP puedan proteger el contenido en los equipos.\n\nSolución: Implementas el paquete de configuración de Endpoint DLP en los equipos.\n\n¿Esto cumple con el objetivo?",
+  "options": {
+    "A": "Sí",
+    "B": "No"
+  },
+  "correct": "A",
+  "explanation": {
+    "yes": "Para que Endpoint DLP funcione en dispositivos Windows 11, es necesario implementar el paquete de configuración de Endpoint DLP en los equipos. Este paquete habilita las capacidades necesarias para que las directivas de Endpoint DLP protejan el contenido local.",
+    "no": ""
+  }
+},{
+  "question": "Tienes un inquilino de Microsoft 365 y 500 equipos que ejecutan Windows 11. Los equipos están incorporados a Microsoft Purview.\n\nDescubres que una aplicación de terceros llamada Tailspin_scanner.exe accedió a información confidencial protegida en varios equipos. Tailspin_scanner.exe está instalada localmente en los equipos.\n\nNecesitas bloquear que Tailspin_scanner.exe acceda a documentos confidenciales sin impedir que la aplicación acceda a otros documentos.\n\nSolución: Desde Microsoft Defender for Cloud Apps, marcas la aplicación como **No sancionada (Unsanctioned)**.\n\n¿Esto cumple con el objetivo?",
+  "options": {
+    "A": "Sí",
+    "B": "No"
+  },
+  "correct": "B",
+  "explanation": {
+    "yes": "",
+    "no": "Marcar una aplicación como No sancionada en Microsoft Defender for Cloud Apps se usa para aplicaciones en la nube y no permite bloquear de forma granular el acceso de una aplicación instalada localmente a documentos confidenciales. Para este escenario se requieren controles a nivel de endpoint, como Endpoint DLP o controles de acceso de aplicaciones en el dispositivo."
+  }
+},{
+  "question": "Implementas la prevención de pérdida de datos para puntos de conexión de Microsoft 365 (Endpoint DLP).\n\nTienes equipos que ejecutan Windows 11 y tienen instaladas las aplicaciones de Microsoft 365. Los equipos están unidos a un inquilino de Microsoft Entra.\n\nNecesitas asegurarte de que las directivas de Endpoint DLP puedan proteger el contenido en los equipos.\n\nSolución: Inscribes los equipos en Microsoft Intune.\n\n¿Esto cumple con el objetivo?",
+  "options": {
+    "A": "Sí",
+    "B": "No"
+  },
+  "correct": "B",
+  "explanation": {
+    "yes": "",
+    "no": "Inscribir los equipos en Microsoft Intune por sí solo no habilita Endpoint DLP. Para que Endpoint DLP funcione, es necesario que los dispositivos estén incorporados correctamente mediante el paquete de configuración de Endpoint DLP o a través de Microsoft Defender para Endpoint. Intune es opcional para la administración, pero no es un requisito para habilitar la protección de Endpoint DLP."
+  }
+},{
+  "question": "Tienes una suscripción de Microsoft 365.\n\nTienes un usuario llamado User1. Varios usuarios tienen acceso completo al buzón de User1.\n\nAlgunos mensajes de correo electrónico enviados a User1 parecen haber sido leídos y eliminados antes de que el usuario los viera.\n\nCuando buscas en el registro de auditoría del portal de Microsoft Purview para identificar quién inició sesión en el buzón de User1, los resultados están en blanco.\n\nNecesitas asegurarte de poder ver futuros inicios de sesión en el buzón de User1.\n\nSolución: Ejecutas el comando Set-Mailbox -Identity \"User1\" -AuditEnabled $true.\n\n¿Esto cumple con el objetivo?",
+  "options": {
+    "A": "Sí",
+    "B": "No"
+  },
+  "correct": "A",
+  "explanation": {
+    "yes": "El comando Set-Mailbox -Identity \"User1\" -AuditEnabled $true habilita la auditoría del buzón para User1. Esto permite registrar acciones como lecturas, eliminaciones y accesos por usuarios delegados, lo que asegura que los futuros accesos al buzón puedan verse en los registros de auditoría de Microsoft Purview.",
+    "no": ""
+  }
+},{
+  "question": "Después de responder una pregunta en esta sección, NO podrás volver a ella. Como resultado, estas preguntas no aparecerán en la pantalla de revisión.\n\nImplementas la prevención de pérdida de datos para puntos de conexión de Microsoft 365 (Endpoint DLP).\n\nTienes equipos que ejecutan Windows 11 y tienen instaladas las aplicaciones de Microsoft 365. Los equipos están unidos a un inquilino de Microsoft Entra.\n\nNecesitas asegurarte de que las directivas de Endpoint DLP puedan proteger el contenido en los equipos.\n\nSolución: Incorporas los equipos a Microsoft Defender for Endpoint.\n\n¿Esto cumple con el objetivo?",
+  "options": {
+    "A": "Sí",
+    "B": "No"
+  },
+  "correct": "A",
+  "explanation": {
+    "yes": "Endpoint DLP requiere que los dispositivos estén incorporados a Microsoft Defender for Endpoint. Esta incorporación permite que Microsoft Purview aplique y refuerce las directivas de DLP directamente en los equipos con Windows 11.",
+    "no": ""
+  }
+},{
+  "question": "Recientemente descubriste que los desarrolladores de tu empresa enviaron por correo electrónico claves de cuentas de Azure Storage en texto sin cifrar a terceros.\n\nNecesitas asegurarte de que, cuando se envíen por correo electrónico claves de cuentas de Azure Storage, los correos estén cifrados.\n\nSolución: Configuras una regla de flujo de correo que coincida con un tipo de información confidencial.\n\n¿Esto cumple con el objetivo?",
+  "options": {
+    "A": "Sí",
+    "B": "No"
+  },
+  "correct": "B",
+  "explanation": {
+    "yes": "",
+    "no": "Una regla de flujo de correo que coincida con un tipo de información confidencial no ofrece las mismas capacidades de detección y protección que una directiva de DLP. Para garantizar el cifrado automático y una detección fiable de claves de Azure Storage, se debe usar una directiva de prevención de pérdida de datos (DLP) configurada en Microsoft Purview."
+  }
+},{
+  "question": "Tienes un inquilino de Microsoft 365 y 500 equipos que ejecutan Windows 11. Los equipos están incorporados a Microsoft Purview.\n\nDescubres que una aplicación de terceros llamada Tailspin_scanner.exe accedió a información confidencial protegida en varios equipos. Tailspin_scanner.exe está instalada localmente en los equipos.\n\nNecesitas bloquear que Tailspin_scanner.exe acceda a documentos confidenciales sin impedir que la aplicación acceda a otros documentos.\n\nSolución: Desde la configuración de prevención de pérdida de datos para puntos de conexión de Microsoft 365 (Endpoint DLP), agregas una ruta de carpeta a las exclusiones de ruta de archivo.\n\n¿Esto cumple con el objetivo?",
+  "options": {
+    "A": "Sí",
+    "B": "No"
+  },
+  "correct": "B",
+  "explanation": {
+    "yes": "",
+    "no": "Las exclusiones por ruta de archivo en Endpoint DLP se usan para excluir ubicaciones del control de DLP, no para bloquear de forma granular una aplicación específica. Esta configuración no permite impedir que una aplicación acceda solo a documentos confidenciales mientras mantiene el acceso a otros documentos."
+  }
+},{
+  "question": "Recientemente descubriste que los desarrolladores de tu empresa enviaron por correo electrónico claves de cuentas de Azure Storage en texto sin cifrar a terceros.\n\nNecesitas asegurarte de que, cuando se envíen por correo electrónico claves de cuentas de Azure Storage, los correos estén cifrados.\n\nSolución: Creas una directiva de prevención de pérdida de datos (DLP) que tenga seleccionada únicamente la ubicación de correo electrónico de Exchange.\n\n¿Esto cumple con el objetivo?",
+  "options": {
+    "A": "Sí",
+    "B": "No"
+  },
+  "correct": "A",
+  "explanation": {
+    "yes": "Una directiva de DLP aplicada únicamente a Exchange puede detectar claves de cuentas de Azure Storage en correos electrónicos y aplicar acciones como el cifrado automático de los mensajes, cumpliendo con el objetivo de proteger la información confidencial enviada por correo.",
+    "no": ""
+  }
+}
+
+  ]
+}
